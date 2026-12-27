@@ -1,0 +1,19 @@
+{
+	"code": "rottenwood",
+	"class": "devGrowth",
+	"creativeinventory": {
+		"general":["*"]
+	},
+	"tags": [
+		"devastation"
+	],
+	"texture": {
+		"base": "block/wood"
+	},
+	"drawtype": "Cube",
+	"lightabsorption": 1,
+	"resistance": 5,
+	"blockmaterial": "Wood",
+	"requiredminingtier": 99,
+	"maxstacksize": 64,
+}

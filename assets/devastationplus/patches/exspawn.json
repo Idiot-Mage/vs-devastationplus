@@ -1,0 +1,19 @@
+
+[
+  {
+    op: "AddMerge",
+    file: "game:config/mobextraspawns.json",
+    path: "/devastationAreaSpawns/quantities",
+    value: {
+        harvester: 0.2
+    }
+  },
+  {
+    op: "AddMerge",
+    file: "game:config/mobextraspawns.json",
+    path: "/devastationAreaSpawns/variantGroups",
+    value: {
+        harvester: ["devastationplus:harvester"]
+    }
+  },
+]

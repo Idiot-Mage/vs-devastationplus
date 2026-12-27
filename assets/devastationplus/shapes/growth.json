@@ -1,0 +1,69 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"leaves.png": [16, 16]
+	},
+	"textures": {
+		"leaves.png": "block/devastation/grass1"
+	},
+	"elements": [
+		{
+			"name": "Cube2",
+			"from": [-1, -4, 6],
+			"to": [19, 16, 10],
+			"rotationOrigin": [9, -2, 8],
+			"faces": {
+				"north": {"texture": "#leaves.png", "uv": [0, 0, 16, 16]}
+			},
+			"rotationX": -22.5,
+			"rotationY": 45,
+			"rotationZ": 22.5,
+			"shade": false
+		},
+		{
+			"name": "Cube3",
+			"from": [2, 0, 12],
+			"to": [22, 20, 16],
+			"rotationOrigin": [12, 2, 14],
+			"faces": {
+				"north": {"texture": "#leaves.png", "uv": [0, 0, 16, 16]}
+			},
+			"rotationX": -166.59707,
+			"rotationY": 50.00892,
+			"rotationZ": 112.59886,
+			"shade": false
+		},
+		{
+			"name": "Cube4",
+			"from": [2, 5, -1],
+			"to": [22, 25, 3],
+			"rotationOrigin": [12, 7, 1],
+			"faces": {
+				"north": {"texture": "#leaves.png", "uv": [0, 0, 16, 16]}
+			},
+			"rotationX": 115.72717,
+			"rotationY": -81.45949,
+			"rotationZ": 21.66661,
+			"shade": false
+		},
+		{
+			"name": "Cube5",
+			"from": [-11, 5, 6],
+			"to": [9, 25, 10],
+			"rotationOrigin": [-1, 7, 8],
+			"faces": {
+				"north": {"texture": "#leaves.png", "uv": [0, 0, 16, 16]}
+			},
+			"rotationX": 3.24221,
+			"rotationY": 4.285,
+			"rotationZ": -82.04455,
+			"shade": false
+		}
+	],
+	"animations": []
+}

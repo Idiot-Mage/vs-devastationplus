@@ -1,0 +1,563 @@
+{
+	"editor": {
+		"backDropShape": "",
+		"collapsedPaths": "",
+		"allAngles": false,
+		"entityTextureMode": false,
+		"singleTexture": false,
+		"vsFormatConverted": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"vintage.png": [32, 32],
+		"aged1.png": [32, 32],
+		"steel3.png": [32, 32],
+		"parts.png": [32, 32],
+		"temporalglow.png": [128, 128],
+		"gold": [16, 16],
+		"temporalgear": [16, 16],
+		"tech-powergeneratormain.png": [32, 32],
+		"tech-powergenerator.png": [32, 32],
+		"statictranslocator_pipes.png": [32, 32],
+		"statictranslocator_gearboxb.png": [32, 32],
+		"blistersteel.png": [32, 32]
+	},
+	"textures": {
+		"gold": "game:block/metal/tarnished/gold",
+		"temporalgear": "game:item/resource/temporalgear",
+		"steel3.png": "game:block/metal/riveted/cupronickel3",
+		"tech-powergeneratormain.png": "game:block/machine/tech/tech-powergeneratormain",
+		"tech-powergenerator.png": "game:block/machine/tech/tech-powergenerator",
+		"statictranslocator_pipes.png": "game:block/machine/statictranslocator/statictranslocator_pipes",
+		"statictranslocator_gearboxb.png": "game:block/machine/statictranslocator/statictranslocator_gearboxb",
+		"blistersteel.png": "game:block/metal/ingot/blistersteel"
+	},
+	"elements": [
+		{
+			"name": "bone",
+			"from": [8, 12.2, 8],
+			"to": [8, 12.2, 8],
+			"rotationOrigin": [8, 12.2, 8],
+			"children": [
+				{
+					"name": "MASTERTEMPGEARMOVER",
+					"from": [0, -12, 0],
+					"to": [1, -11, 1],
+					"rotationOrigin": [0, 0, -0.25],
+					"rotationX": -20.43002,
+					"rotationY": -42.1434,
+					"rotationZ": -14.03293,
+					"children": [
+						{
+							"name": "TEMPORALMOVERpin1",
+							"from": [-8.11842, 11.00753, -1.1173],
+							"to": [7.88158, 13.00753, 0.8827],
+							"rotationOrigin": [0.30985, 11.80753, -0.5272],
+							"rotationX": 16,
+							"rotationZ": 90,
+							"faces": {
+								"north": {"texture": "#gold", "uv": [0, 0, 4, 2]},
+								"east": {"texture": "#gold", "uv": [0, 0, 2, 2]},
+								"south": {"texture": "#gold", "uv": [0, 0, 4, 2]},
+								"west": {"texture": "#gold", "uv": [0, 0, 2, 2]},
+								"up": {"texture": "#gold", "uv": [0, 0, 4, 2]},
+								"down": {"texture": "#gold", "uv": [0, 0, 4, 2]}
+							},
+							"children": [
+								{
+									"name": "TempGearCenter",
+									"from": [7, 0, -1],
+									"to": [9, 2, 3],
+									"rotationOrigin": [7, 0, -1],
+									"faces": {
+										"north": {"texture": "#gold", "uv": [5.5, 5.5, 7.5, 7.5]},
+										"east": {"texture": "#gold", "uv": [0, 2, 4, 4]},
+										"south": {"texture": "#gold", "uv": [1.5, 4, 3.5, 6]},
+										"west": {"texture": "#gold", "uv": [8, 12, 12, 14]},
+										"up": {"texture": "#gold", "uv": [4, 10.5, 6, 14.5]},
+										"down": {"texture": "#gold", "uv": [8, 2.5, 10, 6.5]}
+									},
+									"children": [
+										{
+											"name": "TempGearCenter2",
+											"from": [0, -1, 1],
+											"to": [2, 3, 3],
+											"rotationOrigin": [0, -1, 1],
+											"faces": {
+												"north": {"texture": "#gold", "uv": [12, 10.5, 14, 14.5]},
+												"east": {"texture": "#gold", "uv": [9, 6.5, 11, 10.5]},
+												"south": {"texture": "#gold", "uv": [13.5, 11, 15.5, 15]},
+												"west": {"texture": "#gold", "uv": [0, 1.5, 2, 5.5]},
+												"up": {"texture": "#gold", "uv": [2.5, 1.5, 4.5, 3.5]},
+												"down": {"texture": "#gold", "uv": [8, 12, 10, 14]}
+											}
+										},
+										{
+											"name": "TempCenterWeb",
+											"from": [0.5, -1.5, -1],
+											"to": [1.5, 3.5, 5],
+											"rotationOrigin": [0.5, -1.5, -1],
+											"faces": {
+												"east": {"texture": "#gold", "uv": [0, 8.5, 6, 13.5]},
+												"west": {"texture": "#gold", "uv": [5, 4.5, 11, 9.5]}
+											},
+											"children": [
+												{
+													"name": "TempCenterWeb840",
+													"from": [0.01, -0.5, 0.5],
+													"to": [1.01, 5.5, 5.5],
+													"rotationOrigin": [0, -0.5, 0.5],
+													"faces": {
+														"east": {"texture": "#gold", "uv": [0, 8.5, 5, 14.5]},
+														"west": {"texture": "#gold", "uv": [5, 4.5, 10, 10.5]}
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "TGRIMMOVER",
+									"from": [9.11842, -12.00753, 0.1173],
+									"to": [11.11842, -10.00753, 2.1173],
+									"rotationOrigin": [8, 1, 1],
+									"children": [
+										{
+											"name": "TGRimTop",
+											"from": [-2.11842, 16.00753, -0.7673],
+											"to": [-0.11842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											}
+										},
+										{
+											"name": "TGRimTop1",
+											"from": [-2.10842, 16.00753, -0.7673],
+											"to": [-0.10842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 45
+										},
+										{
+											"name": "TGRimTop2",
+											"from": [-2.11842, 16.00753, -0.7673],
+											"to": [-0.11842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 90
+										},
+										{
+											"name": "TGRimTop3",
+											"from": [-2.10842, 16.00753, -0.7673],
+											"to": [-0.10842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 135
+										},
+										{
+											"name": "TGRimTop4",
+											"from": [-2.10842, 16.00753, -0.7673],
+											"to": [-0.10842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 225
+										},
+										{
+											"name": "TGRimTop5",
+											"from": [-2.10842, 16.00753, -0.7673],
+											"to": [-0.10842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 315
+										},
+										{
+											"name": "TGRimTop6",
+											"from": [-2.11842, 16.00753, -0.7673],
+											"to": [-0.11842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 180
+										},
+										{
+											"name": "TGRimTop7",
+											"from": [-2.11842, 16.00753, -0.7673],
+											"to": [-0.11842, 17.00753, 2.5327],
+											"rotationOrigin": [-2.11842, 13.00753, 0.8827],
+											"faces": {
+												"east": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"west": {"texture": "#temporalgear", "uv": [0, 0, 3, 1]},
+												"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]},
+												"down": {"texture": "#temporalgear", "uv": [0, 0, 2, 3]}
+											},
+											"rotationX": 270
+										}
+									],
+									"faces": {}
+								},
+								{
+									"name": "TGTOOTHMOVER",
+									"from": [9.11842, -12.00753, 0.1173],
+									"to": [11.11842, -10.00753, 2.1173],
+									"rotationOrigin": [8, 1, 1],
+									"children": [
+										{
+											"name": "TGTooth1",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5], "windData": [2, 2, 2, 2], "windMode": [-1, -1, -1, -1]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											}
+										},
+										{
+											"name": "TGTooth2",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 32.73
+										},
+										{
+											"name": "TGTooth3",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 65.46
+										},
+										{
+											"name": "TGTooth4",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 98.19
+										},
+										{
+											"name": "TGTooth5",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 130.92
+										},
+										{
+											"name": "TGTooth6",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 163.65
+										}
+									],
+									"faces": {}
+								},
+								{
+									"name": "TGTOOTHMOVER2",
+									"from": [9.11842, -12.00753, 0.1173],
+									"to": [11.11842, -10.00753, 2.1173],
+									"rotationOrigin": [8, 1, 1],
+									"rotationX": 196.38,
+									"children": [
+										{
+											"name": "TGTooth7",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											}
+										},
+										{
+											"name": "TGTooth8",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 32.73
+										},
+										{
+											"name": "TGTooth9",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 65.46
+										},
+										{
+											"name": "TGTooth10",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 98.19
+										},
+										{
+											"name": "TGTooth11",
+											"from": [-2.06842, 16.50753, 0.2827],
+											"to": [-0.16842, 18.00753, 1.4827],
+											"rotationOrigin": [-2.01842, 13.00753, 0.8827],
+											"faces": {
+												"north": {"texture": "#temporalgear", "uv": [1.5, 9.5, 3, 11]},
+												"east": {"texture": "#temporalgear", "uv": [7.5, 3, 8.5, 4.5]},
+												"south": {"texture": "#temporalgear", "uv": [3, 12.5, 4.5, 14]},
+												"west": {"texture": "#temporalgear", "uv": [3, 13, 4, 14.5]},
+												"up": {"texture": "#temporalgear", "uv": [5, 1.5, 6.5, 2.5]}
+											},
+											"rotationX": 130.92
+										}
+									],
+									"faces": {}
+								}
+							],
+							"rotationY": 0
+						}
+					],
+					"faces": {}
+				}
+			]
+		},
+		{
+			"name": "bone2",
+			"from": [8, 5.53532, 0.46112],
+			"to": [8, 5.53532, 0.46112],
+			"rotationOrigin": [8, 5.53532, 0.46112],
+			"children": [
+				{
+					"name": "cube",
+					"from": [-1, 0.46468, -0.46112],
+					"to": [1, 7.46468, 0.53888],
+					"rotationOrigin": [0, 0.46468, 0.53888],
+					"faces": {
+						"north": {"texture": "#blistersteel.png", "uv": [0, 0, 2, 7]},
+						"east": {"texture": "#temporalgear", "uv": [1, 0, 2, 7]},
+						"south": {"texture": "#gold", "uv": [0, 0, 2, 7]},
+						"west": {"texture": "#temporalgear", "uv": [0, 0, 1, 7]},
+						"up": {"texture": "#temporalgear", "uv": [0, 0, 2, 1]}
+					},
+					"rotationX": 7.5
+				}
+			]
+		},
+		{
+			"name": "bone3",
+			"from": [8, 6.03532, 15.53888],
+			"to": [8, 6.03532, 15.53888],
+			"rotationOrigin": [8, 6.03532, 15.53888],
+			"children": [
+				{
+					"name": "cube",
+					"from": [-1, 0.03532, -0.53888],
+					"to": [1, 7.03532, 0.46112],
+					"rotationOrigin": [0, 0, 0],
+					"faces": {
+						"north": {"texture": "#gold", "uv": [0, 0, 2, 7]},
+						"east": {"texture": "#temporalgear", "uv": [0, 0, 1, 7]},
+						"south": {"texture": "#blistersteel.png", "uv": [0, 0, 2, 7]},
+						"west": {"texture": "#temporalgear", "uv": [1, 0, 2, 7]},
+						"up": {"texture": "#temporalgear", "uv": [0, 1, 2, 2]}
+					},
+					"rotationX": -7.5
+				}
+			]
+		},
+		{
+			"name": "bone4",
+			"from": [8, 21, 8],
+			"to": [8, 21, 8],
+			"rotationOrigin": [8, 21, 8],
+			"children": [
+				{
+					"name": "cube",
+					"from": [-6, -3, -6],
+					"to": [6, 3, 6],
+					"faces": {
+						"north": {"texture": "#statictranslocator_gearboxb.png", "uv": [0, 1, 30, 16]},
+						"east": {"texture": "#statictranslocator_pipes.png", "uv": [0, 11, 28, 22]},
+						"south": {"texture": "#statictranslocator_gearboxb.png", "uv": [0, 1, 30, 16]},
+						"west": {"texture": "#statictranslocator_pipes.png", "uv": [0, 0, 28, 11]},
+						"up": {"texture": "#blistersteel.png", "uv": [0, 0, 31, 31]},
+						"down": {"texture": "#tech-powergenerator.png", "uv": [0, 0, 32, 29], "rotation": 180}
+					}
+				},
+				{
+					"name": "cube",
+					"from": [-5, -2, -5],
+					"to": [5, 2, 5],
+					"faces": {
+						"north": {"texture": "#temporalgear", "uv": [0, 0, 10, 2]},
+						"east": {"texture": "#temporalgear", "uv": [0, 0, 10, 2]},
+						"south": {"texture": "#temporalgear", "uv": [0, 0, 10, 2]},
+						"west": {"texture": "#temporalgear", "uv": [0, 0, 10, 2]},
+						"up": {"texture": "#temporalgear", "uv": [0, 0, 10, 10]},
+						"down": {"texture": "#temporalgear", "uv": [0, 0, 10, 10], "rotation": 180}
+					}
+				}
+			]
+		},
+		{
+			"name": "bone5",
+			"from": [8, 0, 8],
+			"to": [8, 0, 8],
+			"rotationOrigin": [8, 0, 8],
+			"children": [
+				{
+					"name": "cube",
+					"from": [-7, 1, -7],
+					"to": [7, 5, 7],
+					"faces": {
+						"north": {"texture": "#temporalgear", "uv": [0, 0, 14, 4]},
+						"east": {"texture": "#temporalgear", "uv": [0, 0, 14, 4]},
+						"south": {"texture": "#temporalgear", "uv": [0, 0, 14, 4]},
+						"west": {"texture": "#temporalgear", "uv": [0, 0, 14, 4]},
+						"up": {"texture": "#temporalgear", "uv": [0, 0, 14, 14]},
+						"down": {"texture": "#temporalgear", "uv": [0, 0, 14, 14], "rotation": 180}
+					}
+				},
+				{
+					"name": "cube",
+					"from": [-8, 0, -8],
+					"to": [8, 6, 8],
+					"faces": {
+						"north": {"texture": "#steel3.png", "uv": [0, 0, 32, 12]},
+						"east": {"texture": "#steel3.png", "uv": [0, 0, 32, 12]},
+						"south": {"texture": "#steel3.png", "uv": [0, 0, 32, 12]},
+						"west": {"texture": "#steel3.png", "uv": [0, 0, 32, 12]},
+						"up": {"texture": "#tech-powergeneratormain.png", "uv": [0, 0, 32, 32]},
+						"down": {"texture": "#steel3.png", "uv": [0, 0, 32, 32], "rotation": 180}
+					}
+				}
+			]
+		}
+	],
+	"animations": [
+		{
+			"name": "active",
+			"code": "active",
+			"quantityframes": 4,
+			"onActivityStopped": "Rewind",
+			"onAnimationEnd": "Repeat",
+			"keyframes": [
+				{
+					"frame": 0,
+					"elements": {
+						"MASTERTEMPGEARMOVER": {"rotationX": -0.839, "rotationY": -2.3364, "rotationZ": -1.2228},
+						"TEMPORALMOVERpin1": {"rotationX": 0, "rotationY": 67.5, "rotationZ": 0, "offsetX": 0, "offsetY": 0, "offsetZ": 0},
+						"bone": {"rotationX": 0, "rotationY": 0, "rotationZ": 0},
+						"bone2": {"rotationX": 0, "rotationY": 0, "rotationZ": 0, "offsetX": 0, "offsetY": 0, "offsetZ": 0},
+						"bone3": {"rotationX": 0, "rotationY": 0, "rotationZ": 0, "offsetX": 0, "offsetY": 0, "offsetZ": 0},
+						"bone4": {"offsetX": 0, "offsetY": 0, "offsetZ": 0},
+						"bone5": {"offsetX": 0, "offsetY": 0, "offsetZ": 0}
+					}
+				},
+				{
+					"frame": 2,
+					"elements": {
+						"TEMPORALMOVERpin1": {"offsetX": 0, "offsetY": 0.19134, "offsetZ": -0.46194},
+						"bone2": {"rotationX": 3.7244, "rotationY": 0, "rotationZ": 0, "offsetX": 0, "offsetY": 0.03248, "offsetZ": 0.49894},
+						"bone3": {"rotationX": -12.1438, "rotationY": 0, "rotationZ": 0, "offsetX": 0, "offsetY": -0.06218, "offsetZ": 0.49612},
+						"bone4": {"offsetX": -0.5, "offsetY": -0.5, "offsetZ": -0.5},
+						"bone5": {"offsetX": -0.5, "offsetY": 0, "offsetZ": 0.5}
+					}
+				},
+				{
+					"frame": 3,
+					"elements": {
+						"bone": {"rotationX": 0, "rotationY": 360, "rotationZ": 0}
+					}
+				}
+			]
+		}
+	]
+}

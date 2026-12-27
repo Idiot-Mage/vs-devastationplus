@@ -1,0 +1,4 @@
+/home/zero/Mount/nvme2n1p1/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/modinfo.json
+/home/zero/Mount/nvme2n1p1/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.dll
+/home/zero/Mount/nvme2n1p1/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.deps.json
+/home/zero/Mount/nvme2n1p1/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.pdb

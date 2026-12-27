@@ -1,0 +1,32 @@
+[
+  {
+    "file": "game:blocktypes/devastation/soil-chiselable",
+    "op": "AddMerge",
+    "path": "/class",
+    "value": "devGrowth"
+  },
+  {
+    "file": "game:blocktypes/devastation/soil",
+    "op": "AddMerge",
+    "path": "/class",
+    "value": "devGrowth"
+  },
+  {
+    "file": "game:blocktypes/devastation/growth",
+    "op": "AddMerge",
+    "path": "/class",
+    "value": "devGrowth"
+  },
+  {
+    "file": "game:blocktypes/devastation/drock",
+    "op": "AddMerge",
+    "path": "/class",
+    "value": "devGrowth"
+  },
+  {
+    "file": "game:blocktypes/devastation/devgrowth",
+    "op": "Replace",
+    "path": "/class",
+    "value": "devGrowth"
+  }
+]

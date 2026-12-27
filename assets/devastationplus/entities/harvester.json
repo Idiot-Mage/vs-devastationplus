@@ -1,0 +1,236 @@
+{
+    code: "harvester",
+    class: "EntityAgent",
+    tags: ["rust-creature"],
+    weight: 200,
+	hitboxSize: { x: 1, y: 2 },
+	deadHitboxSize: { x: 1, y: 1 },
+	eyeHeight: 1.6,
+	sounds: {
+		hurt: "game:creature/drifter-hurt",
+		death: "game:creature/drifter-death",
+		idle: { path: "game:creature/drifter-idle", range: 14, pitch: { avg: 1, var: 0.25 } }
+	},
+	attributes: {
+		allowInDevastationArea: true,
+		killedByInfoText: "deadcreature-vile",
+		glitchAffected: true,
+		glitchFlicker: true,
+    },
+    dieAnimationCode: "dead",
+    idleAnimationCode: "idle",
+	behaviorConfigs: {
+		health: {
+            maxhealth: 32,
+            damageMultipliers: {
+                tearing: 1.3,
+                slashingattack: 1,
+                piercingattack: 0.7,
+                bluntattack: 0.5
+            }
+		},
+        controlledphysics: { stepHeight: 2 },
+        floatupwhenstuck: {	onlyWhenDead: true },
+		harvestable: {	
+			duration: 2, 
+			fixedweight: true, 
+			drops: [
+                {
+                    type: "item",
+                    code: "gear-temporal",
+                    quantity: { avg: 0.05, var: 0 }
+                },
+                {
+                    type: "item",
+                    code: "gear-rusty",
+                    quantity: { avg: 1, var: 0 }
+                }
+			]
+        },
+    },
+    client: {
+        renderer: "Shape",
+        shape: {"base": "harvester"},
+        behaviors: [
+			{code: "interpolateposition"},
+			{
+				code: "controlledphysics",
+				stepHeight: 2
+			},
+			{ code: "harvestable" },
+			{ code: "health" },
+        ],
+        animations: [
+            {
+                code: "dead",
+                animation: "dead",
+                animationSpeed: 2,
+                weight: 999,
+                blendMode: "Average",
+                triggeredBy: { onControls: ["dead"] }
+            },
+            {
+                code: "idle",
+                animation: "idle",
+                animationSpeed: 1,
+                weight: 0.1,
+                blendMode: "Average",
+                triggeredBy: { defaultAnim: true },
+            },
+            {
+                code: "walk",
+                animation: "walk",
+                animationSpeed: 1,
+                weight: 2,
+                blendMode: "AddAverage"
+            },
+            {
+                code: "sprint",
+                animation: "sprint",
+                animationSpeed: 1,
+                weight: 3,
+                blendMode: "AddAverage"
+            },
+            {
+                code: "attack",
+                animation: "attack",
+                animationSpeed: 1,
+                weight: 4,
+                blendMode: "AddAverage",
+                animationSounds: [
+                    {
+                        frame: 9,
+                        location: "game:effect/gears",
+                        pitch: {avg: 0.5, var: 0.25}
+                    },
+                    {
+                        frame: 23,
+                        location: "game:effect/gears",
+                        pitch: {avg: 1, var: 0.25}
+                    },
+                    {
+                        frame: 70,
+                        location: "game:effect/gears",
+                        pitch: {avg: 2, var: 0.25}
+                    },
+                ]
+            }
+        ]
+    },
+    server: {
+		behaviors:[
+			{
+				code: "controlledphysics",
+				stepHeight: 2
+			},
+			{code: "health"},
+			{
+				code: "deaddecay",
+				hoursToDecay: 3
+			},
+			{
+				code: "despawn",
+				minPlayerDistance: 64,
+				minSeconds: 30
+			},
+			{ code: "harvestable" },
+			{ code: "ripharvestable" },
+			{ 
+                code: "stabilityDrainAura",
+                amount: 0.5,
+                range: 15
+            },
+            {
+                code: "drainStabilityOnAttack",
+                amount: 3
+            },
+			{
+                code: "taskai",
+                aitasks: [
+					{
+						code: "wander", 
+						priority: 1,
+						priorityForCancel: 1,
+						mincooldown: 5000,
+						maxcooldown: 10000,
+						movespeed: 0.005,
+						animationSpeed: 1,
+						animation: "walk"
+					},
+					{
+						code: "getoutofwater",
+						priority: 2,
+						movespeed: 0.015,
+						animation: "walk",
+						animationSpeed: 1.2
+					},
+					{ 
+						code: "lookaround", 
+						priority: 1
+					},
+					{
+						code: "idle",
+						priority: 1,
+						priorityForCancel: 2,
+						executionChance: 0.001,
+						animation: "idle",
+						animationSpeed: 1
+					},
+					{
+                        code: "stayinrange",
+                        priority: 3,
+                        priorityForCancel: 4,
+                        entityCodes: ["player"],
+                        searchRange: 32,
+                        targetRange: 3,
+                        targetRangeTolerance: 3,
+                        searchWaitMs: 1000,
+                        movespeed: 0.03,
+                        animation: "sprint",
+                        animationSpeed: 1.2,
+                        retaliateAttacks: true,
+                        cancelOnHurt: true,
+					},
+					{
+                        code: "multimeleeattack",
+                        priority: 4,
+                        priorityForCancel: 5,
+                        entityCodes: ["player"],
+                        damage: 1.5,
+                        knockbackStrength: -1,
+                        damageTier: 99,
+                        damageType: "Gravity",
+                        attackDurationMs: 5770,
+                        damagePlayerAtMs: [2470,3200,4000,4500],
+                        animation: "attack",
+                        animationSpeed: 1,
+                        minDist: 10,
+                        minVerDist: 10,
+                        attackAngleRangeDeg: 360,
+                        mincooldown: 500,
+                        maxcooldown: 1500
+					}
+                ]
+			}
+        ],
+		spawnconditions: 
+        {
+            runtime: 
+            {
+                group: "hostile",
+                maxQuantity: 6,
+                maxLightLevel: 5,
+                chance: 0.01,
+                lightLevelType: "OnlyBlockLight",
+                insideBlockCodes: ["game:air", "game:tallgrass-*", "game:loosestones-*","game:devastationgrowth-*","game:devgrowth-*"],
+                maxY: 0.35,
+                minY: 0,
+                groupSize: {
+                    dist: "invexp",
+                    avg: 1,
+                    var: 0
+                },
+            }
+        }
+    }
+}

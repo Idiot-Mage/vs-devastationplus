@@ -1,0 +1,11 @@
+{
+    "hello": "hello world!",
+    "block-rottenwood": "Rotting Wood",
+    "block-metalleaves": "Devastated Branches",
+    "block-rotward": "Temporal Anomaly Resonator",
+    "blockdesc-rotward": "This machine prevents the growth of the Rot within a 100 block radius around it when powered.",
+    "item-cleaner": "Chrono Cleanser",
+    "item-creature-harvester": "Harvester",
+    "item-dead-creature-harvester": "Dead Harvester",
+    "game:deathmsg-harvester-1": "{0} got sucked."
+}

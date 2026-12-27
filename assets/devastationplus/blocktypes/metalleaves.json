@@ -1,0 +1,52 @@
+{
+	"code": "metalleaves",
+	"class": "devGrowth",
+	"creativeinventory": {
+		"general":["*"]
+	},
+	"tags": [
+		"devastation"
+	],
+	"texture": {
+		"base": "block/leaves"
+	},
+	shape: { 
+		base: "growth",
+		rotateY: 10,
+		alternates: [
+			{ rotateY: 61 },
+			{ rotateY: 113 },
+			{ rotateY: 164 },
+			{ rotateY: 216 },
+			{ rotateY: 267 },
+			{ rotateY: 319 }
+            ]
+	},
+	"collisionbox": null,
+	"lightabsorption": 1,
+	"resistance": 1,
+	"blockmaterial": "Leaves",
+	"requiredminingtier": 99,
+	"maxstacksize": 64,
+	"renderpass": "OpaqueNoCull",
+	"faceCullMode": "CollapseMaterial",
+	"sideopaque": {
+		"all": false
+    },
+	"sidesolid": {
+		"all": false
+    },
+	"sideao": {
+		"all": true
+    },
+	"emitSideAo": {
+		"all": false
+    },
+	"sounds": {
+		"break": "game:block/plant",
+		"place": "game:block/plant",
+		"hit": "game:block/plant",
+		"walk": "game:walk/grass",
+		"inside": "game:walk/inside/leafy/bushrustle*"
+	},
+}

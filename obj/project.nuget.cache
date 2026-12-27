@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "azeRRitnTLo=",
+  "success": true,
+  "projectFilePath": "/run/media/zero/03eb5ace-ad3f-43a8-9a3b-f1f818310774/vintagestory/devastationplus/devastationplus/devastationplus.csproj",
+  "expectedPackageFiles": [
+    "/home/zero/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.16/microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

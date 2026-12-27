@@ -1,0 +1,4 @@
+/run/media/zero/03eb5ace-ad3f-43a8-9a3b-f1f818310774/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/modinfo.json
+/run/media/zero/03eb5ace-ad3f-43a8-9a3b-f1f818310774/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.dll
+/run/media/zero/03eb5ace-ad3f-43a8-9a3b-f1f818310774/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.deps.json
+/run/media/zero/03eb5ace-ad3f-43a8-9a3b-f1f818310774/vintagestory/devastationplus/devastationplus/bin/Release/Mods/mod/publish/devastationplus.pdb

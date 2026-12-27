@@ -1,0 +1,16 @@
+[
+  {
+    "file": "game:blocktypes/devastation/devgrowth",
+    "op": "Remove",
+    "path": "/renderpass",
+  },
+  {
+    "file": "game:blocktypes/devastation/devgrowth",
+    "op": "AddMerge",
+    "path": "/renderpassByType",
+    "value": {
+        "*-bush": "OpaqueNoCull",
+        "*": "Opaque"
+    }
+  }
+]

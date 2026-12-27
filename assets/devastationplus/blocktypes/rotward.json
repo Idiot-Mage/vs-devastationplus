@@ -1,0 +1,25 @@
+{
+    code: "rotward",
+    class: "BlockRotward",
+    entityClass: "BERotward",
+	creativeinventory: { "general": ["*"] },
+	entityBehaviors: [{ name: "Animatable" }],
+	drawtype: "json",
+	shape: { base: "rotward" },
+	blockmaterial: "Metal",
+	lightAbsorption: 0,
+	resistance: 10,
+	"lightHsv": [32, 5, 4],
+	sideopaque: {
+		all: false
+	},
+	sideao: { all: false },
+	sounds: {
+		"place": "game:block/planks",
+		"walk": "game:walk/wood"
+	},
+    heldSounds: {
+		"invpickup": {path: "game:held/ui-inventory/tuningspear/ui-tuningspear*", pitch: {avg: 1.0, var: 0.25 }, volume: { avg: 1.0, var: 0.0 } },
+		"invplace": {path: "game:held/ui-inventory/tuningspear/ui-tuningspear*", pitch: {avg: 1.0, var: 0.25 }, volume: { avg: 1.0, var: 0.0 } },
+    }
+}
